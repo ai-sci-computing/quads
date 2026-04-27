@@ -1,0 +1,53 @@
+# Doxyfile for the quads project.
+# Generate API docs with:  doxygen Doxyfile
+# Output lands in docs/api/html/index.html.
+
+PROJECT_NAME           = "quads"
+PROJECT_BRIEF          = "Quad meshing of closed triangle surfaces by stripe-pattern parametrization"
+OUTPUT_DIRECTORY       = docs/api
+
+# Inputs
+INPUT                  = src/ README.md docs/design.md
+RECURSIVE              = NO
+FILE_PATTERNS          = *.h *.md
+USE_MDFILE_AS_MAINPAGE = README.md
+
+# Doc style
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = YES
+ALWAYS_DETAILED_SEC    = YES
+INLINE_INHERITED_MEMB  = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = NO
+EXTRACT_LOCAL_METHODS  = NO
+
+# Source browsing — link from doc back to source
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# Output formats
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+HTML_DYNAMIC_SECTIONS  = YES
+
+# Bright (light) theme — don't follow the user's OS dark setting.
+HTML_COLORSTYLE        = LIGHT
+HTML_COLORSTYLE_HUE    = 220   # cool blue accent
+HTML_COLORSTYLE_SAT    = 100
+HTML_COLORSTYLE_GAMMA  = 80    # slightly lighter than default 100
+
+# Diagrams (optional — requires Graphviz; off by default to keep build
+# requirements minimal). Flip to YES if you have `dot` installed.
+HAVE_DOT               = NO
+CALL_GRAPH             = NO
+CALLER_GRAPH           = NO
+
+# Misc
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = NO
